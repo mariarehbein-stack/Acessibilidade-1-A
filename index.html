@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Potterhead - Fã Clube Harry Potter</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte temática via Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">⚡ Potterhead Club</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#casas">As Casas</a></li>
+                <li><a href="#chapeu">Chapéu Seletor</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Bem-vindo ao Mundo Mágico</h1>
+            <p>O ponto de encontro definitivo para todos os fãs de Harry Potter.</p>
+            <a href="#chapeu" class="btn">Descubra sua Casa</a>
+        </div>
+    </section>
+
+    <section id="casas" class="container">
+        <h2>As Casas de Hogwarts</h2>
+        <div class="cards-grid">
+            <div class="card grifinoria">
+                <h3>Grifinória</h3>
+                <p>Onde habitam os corajosos de coração, sua ousadia e bravura destacam os alunos da Grifinória dos demais.</p>
+            </div>
+            <div class="card sonserina">
+                <h3>Sonserina</h3>
+                <p>Quem sabe a Sonserina será a sua casa? E ali fará seus verdadeiros amigos, homens astutos que usam qualquer meio para atingir seus fins.</p>
+            </div>
+            <div class="card corvinal">
+                <h3>Corvinal</h3>
+                <p>Quem sabe a velha e sábia Corvinal, se tiver uma mente pronta, aqueles de grande espírito e saber sempre encontrarão os seus iguais.</p>
+            </div>
+            <div class="card lufa-lufa">
+                <h3>Lufa-Lufa</h3>
+                <p>Quem sabe é na Lufa-Lufa que você vai morar, onde seus moradores são justos e leais, pacientes, verdadeiros e não temem a dor.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="chapeu" class="container chapeu-section">
+        <h2>O Chapéu Seletor</h2>
+        <p>Clique no botão abaixo para descobrir a qual casa de Hogwarts você pertence!</p>
+        <button id="btn-sortear" class="btn">Ser Selecionado!</button>
+        <div id="resultado" class="resultado-box hidden">
+            <h3 id="casa-nome"></h3>
+            <p id="casa-desc"></p>
+        </div>
+    </section>
+
+    <section id="curiosidades" class="container">
+        <h2>Curiosidades Mágicas</h2>
+        <ul class="curiosidades-lista">
+            <li>⚡ J.K. Rowling criou o Dementador baseando-se no seu período de depressão grave.</li>
+            <li>⚡ O patrono de Ron Weasley é um Jack Russell Terrier, conhecido por perseguir lontras — que é justamente o patrono da Hermione.</li>
+            <li>⚡ Apenas bruxos de sangue-puro ou extremamente poderosos conseguem conjurar um Patrono sem forma definida.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Site de fãs criado com magia e código. Harry Potter é marca registrada da Warner Bros.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
